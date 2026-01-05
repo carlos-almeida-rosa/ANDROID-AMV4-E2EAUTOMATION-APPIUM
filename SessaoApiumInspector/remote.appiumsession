@@ -1,0 +1,84 @@
+{
+  "version": "1.0",
+  "caps": [
+    {
+      "type": "object",
+      "enabled": true,
+      "name": "appium:deviceName",
+      "value": "JFL Pixel 3a"
+    },
+    {
+      "type": "object",
+      "enabled": true,
+      "name": "appium:udid",
+      "value": "05CAY1X8HP"
+    },
+    {
+      "type": "object",
+      "enabled": true,
+      "name": "platformName",
+      "value": "Android"
+    },
+    {
+      "type": "text",
+      "enabled": true,
+      "name": "appium:platformVersion",
+      "value": "12"
+    },
+    {
+      "type": "object",
+      "enabled": true,
+      "name": "appium:automationName",
+      "value": "UIAutomator2"
+    },
+    {
+      "type": "object",
+      "enabled": true,
+      "name": "appium:appPackage",
+      "value": "br.virtus.jfl.amiot"
+    },
+    {
+      "type": "object",
+      "enabled": true,
+      "name": "appium:appActivity",
+      "value": "br.virtus.jfl.amiot.ui.main.MainActivity"
+    },
+    {
+      "type": "boolean",
+      "enabled": true,
+      "name": "appium:dontStopAppOnReset",
+      "value": true
+    },
+    {
+      "type": "boolean",
+      "enabled": true,
+      "name": "appium:noReset",
+      "value": true
+    }
+  ],
+  "server": {
+    "local": {},
+    "remote": {},
+    "advanced": {},
+    "sauce": {
+      "dataCenter": "us-west-1"
+    },
+    "headspin": {},
+    "browserstack": {},
+    "lambdatest": {},
+    "testingbot": {},
+    "experitest": {},
+    "roboticmobi": {},
+    "remotetestkit": {},
+    "bitbar": {},
+    "kobiton": {},
+    "perfecto": {},
+    "pcloudy": {},
+    "mobitru": {},
+    "tvlabs": {},
+    "testcribe": {},
+    "webmate": {}
+  },
+  "serverType": "remote",
+  "visibleProviders": []
+}
