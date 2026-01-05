@@ -29,7 +29,6 @@ O framework foi construído utilizando o **Page Object Model (POM)**, que divide
     * `Utils`: Configuração do Driver (Capabilities), esperas explícitas (`WebDriverWait`) e lógica de Scroll nativo.
     * `DataGenerator`: Centralização da geração de dados dinâmicos com Faker.
 
-
 ---
 
 ## 🚀 Diferenciais Técnicos
@@ -51,7 +50,9 @@ O framework foi construído utilizando o **Page Object Model (POM)**, que divide
 ### Execução
 1.  Clone este repositório.
 2.  No arquivo `support/Utils.java`, ajuste o `UDID` para o identificador do seu aparelho (obtenha via `adb devices`).
-3.  Execute via IDE através do arquivo `runners/TestRunner.java` ou via terminal Maven:
+3.  Na 01_login_feature.feature insira um email e uma senha real.
+4.  Na 02_equipmentsNonCCTVCrud.feature insira um serial e senha de um equipamento real. O equipamento utilizado para teste foi QC 1001. O Nome do local fica a escolha do usuário.
+5.  Execute via IDE através do arquivo `runners/TestRunner.java` ou via terminal Maven:
     ```bash
     mvn clean test
     ```
@@ -66,7 +67,7 @@ Após a execução, o Cucumber gera um relatório HTML detalhado na pasta:
 
 ## ⚠️ Disclaimer / Aviso Legal
 Este projeto é independente e foi desenvolvido para fins de estudo de automação de testes. 
-O aplicativo JFL Amiot é de propriedade intelectual da JFL Alarmes. 
+O aplicativo Active Mobile V4 é de propriedade intelectual da JFL Alarmes. 
 Nenhum código-fonte do aplicativo foi utilizado ou violado, 
 apenas a interface pública foi mapeada para fins de exercício técnico.
 
